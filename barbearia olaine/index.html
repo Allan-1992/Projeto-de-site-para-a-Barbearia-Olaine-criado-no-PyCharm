@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barbearia Olaine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="logo">O</div>
+          <div>
+            <h1>Barbearia Olaine</h1>
+            <p>Estilo, corte e atendimento premium</p>
+          </div>
+        </div>
+        <nav class="site-nav">
+          <a href="#servicos">Serviços</a>
+          <a href="#agendamento">Agendar</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Bem-vindo à sua barbearia online</p>
+            <h2>Transforme seu visual com a Barbearia Olaine</h2>
+            <p>
+              Corte clássico, barba feita e atendimento personalizado em um ambiente
+              moderno. Agende seu horário e venha viver uma experiência exclusiva.
+            </p>
+            <a class="button button-primary" href="#agendamento">Agendar Agora</a>
+          </div>
+          <div class="hero-card">
+            <h3>Horário de atendimento</h3>
+            <p>Segunda a Sexta - 09:00 às 20:00</p>
+            <p>Sábado - 09:00 às 15:00</p>
+            <div class="hero-highlights">
+              <span>Corte Profissional</span>
+              <span>Barba &amp; Sobrancelhas</span>
+              <span>Ambiente Aconchegante</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="servicos">
+        <div class="section-header">
+          <p class="eyebrow">Nossos Serviços</p>
+          <h2>Precious serviços que combinam com seu estilo</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Corte Masculino</h3>
+            <p>Corte tradicional, degrade e acabamento com navalha.</p>
+          </article>
+          <article class="service-card">
+            <h3>Barba</h3>
+            <p>Barba modelada, higienização e finalização com toalha quente.</p>
+          </article>
+          <article class="service-card">
+            <h3>Combo Premium</h3>
+            <p>Corte + barba + tratamento capilar para um visual completo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-accent" id="agendamento">
+        <div class="container schedule-grid">
+          <div>
+            <p class="eyebrow">Agendamento</p>
+            <h2>Reserve seu horário online</h2>
+            <p>
+              Preencha seus dados e escolha o melhor horário. Após o envio, você
+              receberá a confirmação aqui mesmo no site.
+            </p>
+          </div>
+
+          <form class="booking-form" id="booking-form">
+            <label>
+              Nome completo
+              <input type="text" name="name" id="name" required />
+            </label>
+            <label>
+              Telefone
+              <input type="tel" name="phone" id="phone" required placeholder="(99) 99999-9999" />
+            </label>
+            <label>
+              Serviço
+              <select name="service" id="service" required>
+                <option value="">Selecione</option>
+                <option value="Corte Masculino">Corte Masculino</option>
+                <option value="Barba">Barba</option>
+                <option value="Combo Premium">Combo Premium</option>
+              </select>
+            </label>
+            <label>
+              Data
+              <input type="date" name="date" id="date" required />
+            </label>
+            <label>
+              Hora
+              <input type="time" name="time" id="time" required />
+            </label>
+            <label>
+              Observações
+              <textarea name="notes" id="notes" rows="4" placeholder="Ex: Prefiro horario da tarde"></textarea>
+            </label>
+            <button class="button button-secondary" type="submit">Enviar agendamento</button>
+            <p class="success-message" id="success-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section container" id="contato">
+        <div class="section-header">
+          <p class="eyebrow">Contato</p>
+          <h2>Fale com a gente</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Endereço</h3>
+            <p>Rua Principal, 123, Centro</p>
+            <p>São Paulo - SP</p>
+          </div>
+          <div class="contact-card">
+            <h3>Telefone</h3>
+            <p>(11) 99999-9999</p>
+            <p>WhatsApp disponível</p>
+          </div>
+          <div class="contact-card">
+            <h3>Redes Sociais</h3>
+            <p>@barbeariaolaine</p>
+            <p>Instagram e Facebook</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Barbearia Olaine. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
